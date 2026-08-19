@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Route Override Admin — Prototype</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <!-- Top bar -->
+      <header class="topbar">
+        <div class="brand">
+          <span class="brand-mark">◈</span>
+          <span class="brand-name">FleetAdmin</span>
+          <span class="brand-tag">Prototype</span>
+        </div>
+        <div class="topbar-right">
+          <label class="actor-picker">
+            <span class="actor-picker-label">Acting as</span>
+            <select id="actorSelect" aria-label="Acting as"></select>
+          </label>
+        </div>
+      </header>
+
+      <div class="layout">
+        <!-- Left navigation -->
+        <nav class="sidenav" aria-label="Admin sections">
+          <div class="nav-search">
+            <input id="navSearch" type="search" placeholder="Search settings…" aria-label="Search settings" />
+          </div>
+          <ul id="navList" class="nav-list"></ul>
+          <div class="nav-footer">
+            <button id="resetBtn" class="btn btn-ghost btn-sm" title="Reset all prototype data">Reset demo data</button>
+          </div>
+        </nav>
+
+        <!-- Main content -->
+        <main id="view" class="content" tabindex="-1"></main>
+      </div>
+    </div>
+
+    <!-- Toast host -->
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script type="module" src="js/app.js"></script>
+  </body>
+</html>

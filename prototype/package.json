@@ -1,0 +1,10 @@
+{
+  "name": "route-override-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Prototype: enterprise route override authority matrix, discoverability & audit logging",
+  "scripts": {
+    "test": "node --test"
+  }
+}
